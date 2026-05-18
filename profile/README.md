@@ -8,4 +8,4 @@ This GitHub organization is held defensively to prevent name confusion as the pr
 
 ## Contact
 
-For trademark or name-conflict inquiries: czer@zynthware.com
+For trademark or name-conflict inquiries: help@zynthware.com
